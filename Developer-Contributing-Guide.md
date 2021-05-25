@@ -130,9 +130,76 @@ git remote add upstream https://github.com/hackforla/lucky-parking.git
 
 ##### Step 4a. Client Environment
 
+**change your current directory to client to install all the dependencies:**
+```bash
+cd js/client
+npm install
+```
+
+**create your private Mapbox token:**
+
+1. open your browser and search for `https://account.mapbox.com/`
+
+1. if you have a Mapbox account, sign in with your credentials. Or click on the link `Sign up for Mapbox >` 
+
+1. <img src="https://user-images.githubusercontent.com/68657634/119439366-14ed0400-bcd7-11eb-9e64-4059c2f1e575.png" alt="mapbox sign-in form" width="400"> 
+
+1. once logged in, click on `+ Create a token` button
+
+1. <img src="https://user-images.githubusercontent.com/68657634/119439723-cab85280-bcd7-11eb-9543-680a6f0463d3.png" alt="mapbox create token button on account page" width="600">
+
+1. put `lucky-parking` in name input, keep default check boxes. Then click `Create token` to finalize the process
+<details>
+<summary>Click to see the Create token page</summary>
+<img src="https://user-images.githubusercontent.com/68657634/119440336-f425ae00-bcd8-11eb-9a6a-5d3401595f6a.jpg" alt="Create token page">
+</details>
+
+**set environment variables**
+find your `lucky-parking` token on `https://account.mapbox.com/access-tokens/`:
+```bash
+cd js/client/.envexample
+```
+
+1. copy token and paste in `client/.envexample` file on line 1 after `REACT_APP_MAP_BOX_TOKEN=`
+
+1. change file name from `.envexample` to `.env`
+
 ##### Step 4b. Server Environment
 
+**change your current directory to server to install all the dependencies:**
+```bash
+cd js/server
+npm install
+```
 
+**set environment variables**
+ask team lead or fellow engineers for server side environment variables:
+```bash
+cd js/server/.envexample
+```
+
+1. copy credentials and paste in `server/.envexample` file 
+
+1. change file name from `.envexample` to `.env`
+
+##### Step 4c. setup AWS EC2 credentials to access the parking citation data database
+
+go to your .ssh folder:
+```bash
+cd
+cd .ssh
+touch lucky_ec2.pem
+nano lucky_ec2.pem
+```
+
+1. ask team lead or fellow engineers for RSA private key, copy and paste into lucky_ec2.pem file
+
+1. change the access permissions of lucky_ec2.pem:
+```bash
+chmod 400 lucky_ec2.pem
+```
+
+You should be ready to work on issue from this point onward. If more assistance needed, feel free to reach out to team lead or fellow engineers.
 
 #### Step 5: Work on an issue using git  
 
