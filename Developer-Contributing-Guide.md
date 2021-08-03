@@ -317,7 +317,7 @@ From https://github.com/hackforla/website
 ```
 
 You can safely ignore changes in other issue branches, such as
-`bonnie` above. But if you see changes in master, you should
+`221-fix-logo-width` above. But if you see changes in master, you should
 incorporate those changes into your repository before merging or
 rebasing your issue branch. Use the [instructions below](#incorporating-changes-from-upstream)
 to bring your fork up to date with the main repository.
