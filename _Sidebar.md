@@ -19,7 +19,7 @@
 
 <br>
 
-+ **[UX Research Responsibilities]**
++ **[UX Research Responsibilities](UX-Responsibilities)**
 
 </details>
 
@@ -29,7 +29,7 @@
 
 <br>
 
-+ **[UI Design Responsibilities]**
++ **[UI Design Responsibilities](UI-Responsibilities)**
 
 </details>
 
@@ -39,6 +39,7 @@
 
 <br>
 
++ **[DEV Responsibilities](DEV-Responsibilities)** 
 + **[Contributing to the Lucky Parking Repository](Developer-Contributing-Guide)**
 + **[Pull Request Review Process](How-to-Review-Pull-Requests)**
 
