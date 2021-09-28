@@ -45,7 +45,7 @@
 * [Pull Request Review Guide](How-to-Review-Pull-Requests)
 
 ## Data Scientists' Guide:
-* [Data Responsibilities](Data-Responsibilities)
+* [Data Team Responsibilities](Data-Team-Responsibilities)
 * [Data Team Contributing Guide](https://github.com/hackforla/lucky-parking/wiki/Data-Team-Contributing-Guide)
 
 ## PM Guide
