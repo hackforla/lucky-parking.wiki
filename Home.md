@@ -34,12 +34,13 @@
 # Guides
 
 ## Research Guide
-* [UX Research Responsibilities]
+* [UX Responsibilities](UX-Responsibilities)
 
 ## UX/UI Guide
-* [UI Design Responsibilities]
+* [UI Responsibilities](UI-Responsibilities)
 
 ## Developers' Guide:
+* [DEV Responsibilities](DEV-Responsibilities)
 * [Lucky Parking Developers' Contributing Guide](Developer-Contributing-Guide)
 * [Pull Request Review Guide](How-to-Review-Pull-Requests)
 
