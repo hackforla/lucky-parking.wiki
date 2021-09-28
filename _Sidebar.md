@@ -50,11 +50,19 @@
 
 <br>
 
++ **[Data Responsibilities](Data-Responsibilities)**
 + **[Contributing to the Lucky Parking Repository](Data-Team-Contributing-Guide)**
 
 </details>
 
+<details>
+<summary>Product Managers' Guides</summary>
 
+<br>
+
++ **[PM Responsibilities](PM-Responsibilities)**
+
+</details>
 
 ## Offboarding
 <details>
