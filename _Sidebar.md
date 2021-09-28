@@ -19,7 +19,7 @@
 
 <br>
 
-+ **[UX Research Responsibilities](UX-Responsibilities)**
++ **[UX Responsibilities](UX-Responsibilities)**
 
 </details>
 
@@ -29,7 +29,7 @@
 
 <br>
 
-+ **[UI Design Responsibilities](UI-Responsibilities)**
++ **[UI Responsibilities](UI-Responsibilities)**
 
 </details>
 
