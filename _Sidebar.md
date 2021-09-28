@@ -2,7 +2,38 @@
 
 **Click the arrow below each category to view links** (or view original alphabetical list by clicking "Pages" above) :
 
-## Onboarding
+## Onboarding Guides
+<details>
+<summary>Lucky Parking Product Journey</summary>
+
+<br>
+
++ **[Lucky Parking Meeting Minutes](https://drive.google.com/file/d/1g5DmbiQrfxi8F8Vaj6fHjp1X1AnP2Acl/view)**
++ **[Lucky Parking Product Journey]**
+
+</details>
+
+
+<details>
+<summary>UX Researchers' Guides</summary>
+
+<br>
+
++ **[UX Research Responsibilities]**
+
+</details>
+
+
+<details>
+<summary>UI Designers' Guides</summary>
+
+<br>
+
++ **[UI Design Responsibilities]**
+
+</details>
+
+
 <details>
 <summary>Developers' Guides</summary>
 
@@ -19,5 +50,17 @@
 <br>
 
 + **[Contributing to the Lucky Parking Repository](Data-Team-Contributing-Guide)**
+
+</details>
+
+
+
+## Offboarding
+<details>
+<summary>Handing over responsibilities</summary>
+
+<br>
+
++ **[Offboarding Checklist]**
 
 </details>
