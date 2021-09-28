@@ -52,4 +52,4 @@
 * [PM Responsibilities](PM-Responsibilities)
 
 # Leaving the project
-• [Handing Over Process]
+• [Handing Over Process](Offboarding-Checklist)
