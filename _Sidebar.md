@@ -70,6 +70,6 @@
 
 <br>
 
-+ **[Offboarding Checklist]**
++ **[Offboarding Checklist](Offboarding-Checklist)**
 
 </details>
