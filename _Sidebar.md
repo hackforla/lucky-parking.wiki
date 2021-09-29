@@ -35,6 +35,17 @@
 
 
 <details>
+<summary>Data Scientists' Guide</summary>
+
+<br>
+
++ **[Data Team Responsibilities](Data-Team-Responsibilities)**
++ **[Contributing to the Lucky Parking Repository](Data-Team-Contributing-Guide)**
+
+</details>
+
+
+<details>
 <summary>Developers' Guides</summary>
 
 <br>
@@ -45,15 +56,6 @@
 
 </details>
 
-<details>
-<summary>Data Scientists' Guide</summary>
-
-<br>
-
-+ **[Data Team Responsibilities](Data-Team-Responsibilities)**
-+ **[Contributing to the Lucky Parking Repository](Data-Team-Contributing-Guide)**
-
-</details>
 
 <details>
 <summary>Product Managers' Guides</summary>
@@ -63,6 +65,7 @@
 + **[PM Responsibilities](PM-Responsibilities)**
 
 </details>
+
 
 ## Offboarding
 <details>
