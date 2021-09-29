@@ -52,14 +52,14 @@
 ## UX/UI Guide
 * [UI Responsibilities](UI-Responsibilities)
 
+## Data Scientists' Guide:
+* [Data Team Responsibilities](Data-Team-Responsibilities)
+* [Data Team Contributing Guide](https://github.com/hackforla/lucky-parking/wiki/Data-Team-Contributing-Guide)
+
 ## Developers' Guide:
 * [DEV Responsibilities](DEV-Responsibilities)
 * [Lucky Parking Developers' Contributing Guide](Developer-Contributing-Guide)
 * [Pull Request Review Guide](How-to-Review-Pull-Requests)
-
-## Data Scientists' Guide:
-* [Data Team Responsibilities](Data-Team-Responsibilities)
-* [Data Team Contributing Guide](https://github.com/hackforla/lucky-parking/wiki/Data-Team-Contributing-Guide)
 
 ## PM Guide
 * [PM Responsibilities](PM-Responsibilities)
