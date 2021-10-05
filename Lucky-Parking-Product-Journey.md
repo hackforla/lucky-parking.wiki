@@ -60,6 +60,7 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
 <!-- "Milestones" -->
 [Initial Application]: link
+[Second stage Application]: link
 [Open Ideation]: link
 [Urban Planning Tool]: link
 [Usability Optimization]: link
@@ -76,6 +77,7 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
 **Milestones**
 | [Initial Application](#Initial) 
+| [Second Stage Application](#SecondApp)
 | [Open Ideation](#OpenIdeation) 
 | [Urban Planning Tool](#UrbanPlanningTool) 
 | [Usability Optimization](#UsabilityOptimization)
@@ -107,40 +109,49 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 ### [Initial Application]
 1. What does our application do?
 
-* Figure out what is the probability of getting a citation ticket based on where you parked.
+* *Find a paid parking spot with least possibility to get a parking citations.* 
+* *We aimed to give users the calculated probability of getting citations for each parking spots.* 
 
 2. Who are our stakeholders and end-users?
 
-* Anyone who wants to avoid getting parking citation.
+* *End-users are our stakeholders.* 
+* *The targeted end-users were all the residents in the LA county who wants to avoid getting parking citation.*
 
 3. What can we do to improve our product?
 
-* Stop building this application because lack of information.
+* *This project needs more information in regards to each citation ticket to create a calculated probability.* 
+* *To improve our product, we need to find a specific end-user and develop according to their needs.*
 
 4. Why is our next immediate action important?
 
-* Pivot to new idea for existing parking citation data.
+*  *We stop building this iteration of Lucky Parking. We pivoted to new idea for existing parking citation data.*
 
 #### Milestone Summary 
 
 [Return to top](#Top)
 
-### [Second stage Application]
+<a name="SecondApp"/>
+
+### [Second Stage Application]
 1. What does our application do?
 
-* With existing Los Angelous Parking Citation Data, we can create a mapping tool that analyzes parking citation in a local area. 
+* *With the Los Angelous parking citation data, we cleaned the dataset to create a mapping tool that help us visualize parking citations in a local area.* 
 
 2. Who are our stakeholders and end-users?
 
-* LA City of Transportation and whoever interested in parking citation visualization.
+* *We had LA City of Transportation in mind as our stakeholders.*
+* *We made the data easy to visualize for whoever interested in parking citation visualization.*
 
 3. What can we do to improve our product?
 
-* We plotted dots on the map to visualize parking citations.
+* *We cleaned the dataset.*
+* *We analyzed and found interesting relationship between citations and various factors.*
+* *We plotted dots on the map to visualize parking citations.*
 
 4. Why is our next immediate action important?
 
-* We created heat map for better visualization of the clean data.
+* *We wanted to make the visualization more friendly to users.* 
+* *We created heat map for better visualization of the clean data.*
 
 #### Milestone Summary 
 
@@ -152,7 +163,10 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 ### [Open Ideation]
 1. What does our application do?
 
-* Exploring possibilities utilizing existing clean data, such as building mobile application to help Los Angeles residents finding parking, adding augmented reality features to better assist the parking procurement, and creating parking scores for commercial and residential areas to inform residents how accessible parking is in one area.
+* *Exploring all the possibilities utilizing the clean dataset. Ideas as following:* 
+   * *Building mobile application to help Los Angeles residents finding parking.* 
+   * *Adding augmented reality features to better assist the parking procurement.* 
+   * *Creating parking scores for commercial and residential areas to inform residents how accessible parking is in one area.*
 
 2. Who are our stakeholders and end-users?
 
