@@ -106,6 +106,8 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
 ### [Initial Application]
 1. What does our application do?
+
+Probability of getting a citation ticket based on what street you are currently parked on, stop approaching this, because lack of information
 2. Who are our stakeholders and end-users?
 3. What can we do to improve our product?
 4. Why is our next immediate action important?
@@ -113,6 +115,21 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 #### Milestone Summary 
 
 [Return to top](#Top)
+
+### [Second stage Application]
+1. What does our application do?
+
+Mapping tool, following steps of 411, analyze parking citation in a local area. 
+2. Who are our stakeholders and end-users?
+3. What can we do to improve our product?
+Plotting dots
+4. Why is our next immediate action important?
+Creating heat map for better visualization
+
+#### Milestone Summary 
+
+[Return to top](#Top)
+
 
 <a name="OpenIdeation"/>
 
