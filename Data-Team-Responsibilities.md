@@ -7,7 +7,8 @@ Visualization of parking data to assist in understanding the effects of parking 
 The project maps the 12.5 million parking citations on a web application that is easy to use, yet able to provide meaningful insight about the parking citations that occur in their neighborhoods. 
 
 ## Project Importance:
-...
+
+To provide concise and easily understandable impact of the inequity in parking across the Los Angelous area. This product aims to empower neighborhood and city council members with the knowledge of how certain districts risks/disadvantages may out-weight the benefit of the current parking enforcement and provide data to showcase the inequity in the current system.
 
 ## Future Features:
 1. ...
