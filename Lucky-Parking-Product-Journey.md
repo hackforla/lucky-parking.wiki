@@ -107,10 +107,19 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 ### [Initial Application]
 1. What does our application do?
 
-Probability of getting a citation ticket based on what street you are currently parked on, stop approaching this, because lack of information
+* Figure out what is the probability of getting a citation ticket based on where you parked.
+
 2. Who are our stakeholders and end-users?
+
+* Anyone who wants to avoid getting parking citation.
+
 3. What can we do to improve our product?
+
+* Stop building this application because lack of information.
+
 4. Why is our next immediate action important?
+
+* Pivot to new idea for existing parking citation data.
 
 #### Milestone Summary 
 
@@ -119,12 +128,19 @@ Probability of getting a citation ticket based on what street you are currently 
 ### [Second stage Application]
 1. What does our application do?
 
-Mapping tool, following steps of 411, analyze parking citation in a local area. 
+* With existing Los Angelous Parking Citation Data, we can create a mapping tool that analyzes parking citation in a local area. 
+
 2. Who are our stakeholders and end-users?
+
+* LA City of Transportation and whoever interested in parking citation visualization.
+
 3. What can we do to improve our product?
-Plotting dots
+
+* We plotted dots on the map to visualize parking citations.
+
 4. Why is our next immediate action important?
-Creating heat map for better visualization
+
+* We created heat map for better visualization of the clean data.
 
 #### Milestone Summary 
 
@@ -135,8 +151,16 @@ Creating heat map for better visualization
 
 ### [Open Ideation]
 1. What does our application do?
+
+* Exploring possibilities utilizing existing clean data, such as building mobile application to help Los Angeles residents finding parking, adding augmented reality features to better assist the parking procurement, and creating parking scores for commercial and residential areas to inform residents how accessible parking is in one area.
+
 2. Who are our stakeholders and end-users?
+
+* Every Los Angeles resident.
+
 3. What can we do to improve our product?
+
+
 4. Why is our next immediate action important?
 
 #### Milestone Summary 
