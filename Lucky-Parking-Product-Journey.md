@@ -61,6 +61,7 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 <!-- "Milestones" -->
 [Initial Application]: link
 [Second stage Application]: link
+[LA parking citation data]: https://data.lacity.org/Transportation/Parking-Citations/wjz9-h9np
 [Open Ideation]: link
 [Urban Planning Tool]: link
 [Usability Optimization]: link
@@ -135,12 +136,12 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 ### [Second Stage Application]
 1. What does our application do?
 
-* *With the Los Angelous parking citation data, we cleaned the dataset to create a mapping tool that help us visualize parking citations in a local area.* 
+* *We cleaned the [LA parking citation data], and incorporate the clean dataset to create a mapping tool that help visualize parking citation patterns in a local area.* 
 
 2. Who are our stakeholders and end-users?
 
 * *We had LA City of Transportation in mind as our stakeholders.*
-* *We made the data easy to visualize for whoever interested in parking citation visualization.*
+* *Whoever interested in parking citation visualization.*
 
 3. What can we do to improve our product?
 
