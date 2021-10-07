@@ -107,7 +107,7 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
 <a name="Initial"/>
 
-### [Initial Application]
+### [Initial Application] - Mar 2020 to Nov 2020
 1. What does our application do?
 
 * *Find a paid parking spot with least possibility to get a parking citations.* 
