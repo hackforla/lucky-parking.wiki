@@ -75,7 +75,9 @@ Note that this copy is on a remote server on the GitHub website and not on your 
 
 If you click the icon again, it will not create a new fork but instead give you the URL associated with your fork.
 
-#### Step 3: Clone your online repository to your local computer
+#### Step 3: Setting up your repository
+
+##### Step 3a. Clone your online repository to your local computer
 
 For git beginners, this process will create a third copy of the repository on your local desktop.
 
@@ -126,13 +128,38 @@ git remote set-url origin https://github.com/your_GitHub_user_name/lucky-parking
 ```bash
 git remote add upstream https://github.com/hackforla/lucky-parking.git
 ```
+
+##### Step 3b. Setting up the dev branch
+As mentioned in [CONTRIBUTING.md](https://github.com/hackforla/lucky-parking/blob/master/CONTRIBUTING.md), developers should create their branches from the `dev` branch and make pull requests to the `dev` branch.
+
+** Create the dev branch **
+1. Fetch the most recent changes on the upstream remote
+```
+git fetch upstream`
+```
+
+2. Create the `dev` branch off of the upstream remote branch
+```
+git checkout -b dev upstream/dev
+```
+
+3. When working on issues, create branches off of the newly created `dev` branch.
+
+** Update the dev branch with upstream changes
+Update the branch with the latest changes using the following:
+```
+git fetch upstream
+git checkout dev
+git pull
+```
+
 #### Step 4: Setting up Developer Environment
 
 ##### Step 4a. Client Environment
 
 **change your current directory to client to install all the dependencies:**
 ```bash
-cd js/client
+cd client
 npm install
 ```
 
@@ -157,7 +184,7 @@ npm install
 **set environment variables**
 find your `lucky-parking` token on `https://account.mapbox.com/access-tokens/`:
 ```bash
-cd js/client/.envexample
+cd client/.envexample
 ```
 
 1. copy token and paste in `client/.envexample` file on line 1 after `REACT_APP_MAP_BOX_TOKEN=`
@@ -168,14 +195,14 @@ cd js/client/.envexample
 
 **change your current directory to server to install all the dependencies:**
 ```bash
-cd js/server
+cd server
 npm install
 ```
 
 **set environment variables**
 ask team lead or fellow engineers for server side environment variables:
 ```bash
-cd js/server/.envexample
+cd server/.envexample
 ```
 
 1. copy credentials and paste in `server/.envexample` file 
@@ -213,14 +240,14 @@ The `git branch` command will let you know what branch you are in, and what bran
 git branch
 ```
 
-You will see a list of all of your branches. There will be a star (`*`) next to the branch that you are currently in. By default you should start on the `master` branch.
+You will see a list of all of your branches. There will be a star (`*`) next to the branch that you are currently in. By default you should start on the `dev` branch.
 
-Note: when you work on future issues, you must always be in the `master` branch when creating a new branch.
+Note: when you work on future issues, you must always be in the `dev` branch when creating a new branch.
 
-If you are not currently in the `master` branch, run the following command to return to it:
+If you are not currently in the `dev` branch, run the following command to return to it:
 
 ```bash
-git checkout master
+git checkout dev
 ```
 
 b) Create a new branch where you will work on your issue
@@ -326,40 +353,10 @@ to bring your fork up to date with the main repository.
 ### Incorporating changes from upstream
 
 Your fork of this repository on GitHub, and your local clone of that fork, will
-get out of sync with this (upstream) repository from time to time.  (That's what has happened when you see something like "This branch is 1 commit behind hackforla:master" on the github website version of your lucky parking repository.)
+get out of sync with this (upstream) repository from time to time.  (That's what has happened when you see something like "This branch is 1 commit behind hackforla:dev" on the github website version of your lucky parking repository.)
 
 One way to keep your fork up to date with this repository is to follow
 these instruction: [Syncing your fork to the original repository via the browser](https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser)
-
-You can also update your fork via the local clone of your fork, using
-these instructions. Assuming you have a local clone with remotes
-`upstream` (this repo) and `origin` (your GitHub fork of this repo):
-
-First, you will need to create a local branch which tracks upstream/master.  You will only need to do this once; you do not need to do this every time you want to incorporate upstream changes. 
-
-Run the following two commands: 
-
-```bash
-git fetch upstream
-git checkout -b upstream-master --track upstream/master
-```
-
-If you have already created the branch upstream-master, the following commands will incorporate upstream changes: 
-
-```bash
-git checkout upstream-master # Move to the branch you want to merge with. 
-git pull  # This updates your tracking branch to match the master branch in this repository
-git checkout master  # Move back to your master branch
-git merge upstream-master  # Merge to bring your master current. 
-```
-If you do all your work on topic branches (as suggested above) and keep master free of local modifications, this merge should apply cleanly.
-
-Then push the merge changes to your GitHub fork:  
-
-```bash
-git push
-```
-If you go to your online github repository this should remove the message "This branch is x commit behind hackforla:master".
 
 #### Incorporating changes into your topic branch
 
@@ -370,7 +367,7 @@ topic branch to GitHub (or shared it with another collaborator).
 
 ```bash
 git checkout 221-fix-logo-width
-git rebase master
+git rebase dev
 ```
 
 If you receive warnings about conflicts, abort the rebase with `git
@@ -378,7 +375,7 @@ rebase --abort` and instead merge master into your branch.
 
 ```bash
 git checkout 221-fix-logo-width
-git merge master
+git merge dev
 ```
 
 #### Step 7: Status Updates
@@ -414,15 +411,15 @@ the changes to your local branch (e.g. `221-fix-logo-width`).
 
 Important: After you completed your assignment and committed all of the changes, before moving onto your next issue and creating a new branch, you must leave your current branch and return to the `master` branch. From there you can checkout into a new branch. (This ensures you don’t accidentally include the changes from your previous branch in your new branch).
 
-Run the following command to return to the `master` branch:
+Run the following command to return to the `dev` branch:
 
 ```bash
-git checkout master
+git checkout dev
 ```
 
 From here, once your pull request is approved and merged you can pull the recent merge from the Hack For LA repository and delete your local branch:
 ```bash
-git pull upstream master
+git pull upstream dev
 git branch -d <your-feature-branch>
 ```
 Managing branches this way will keep the commit logs cleaner on the Hack For LA repository, versus merging your completed feature branches into your local repo.
