@@ -1,6 +1,6 @@
 # How to Contribute
 
-To develop lucky parking application, you'll need to first clone the repository on to your computer. For new Git users, see the [Using Git](#using-git) section below. <br><br>
+Before reading, please refer to our [CONTRIBUTING.md file](https://github.com/hackforla/lucky-parking/blob/master/CONTRIBUTING.md). To develop lucky parking application, you'll need to first clone the repository on to your computer. For new Git users, see the [Using Git](#using-git) section below. <br><br>
 
 # OVERVIEW
 **Set up**
