@@ -8,7 +8,7 @@ Before reading, please refer to our [CONTRIBUTING.md file](https://github.com/ha
 
 2. [Using Git](#using-git) and [Fork the Repo](#step-2-fork-the-repository)
 
-3. [Clone to your local machine](#step-3-clone-your-online-repository-to-your-local-computer)
+3. [Setting up your repository](#step-3-setting-up-your-repository)
 
 4. [Set up developer environment](#step-4-setting-up-developer-environment)
 
