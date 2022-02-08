@@ -136,7 +136,7 @@ As mentioned in [CONTRIBUTING.md](https://github.com/hackforla/lucky-parking/blo
 
 1. Fetch the most recent changes on the upstream remote
 ```
-git fetch upstream`
+git fetch upstream
 ```
 
 2. Create the `dev` branch off of the upstream remote branch
