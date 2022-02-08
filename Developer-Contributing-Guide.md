@@ -133,6 +133,7 @@ git remote add upstream https://github.com/hackforla/lucky-parking.git
 As mentioned in [CONTRIBUTING.md](https://github.com/hackforla/lucky-parking/blob/master/CONTRIBUTING.md), developers should create their branches from the `dev` branch and make pull requests to the `dev` branch.
 
 **Create the dev branch**
+
 1. Fetch the most recent changes on the upstream remote
 ```
 git fetch upstream`
@@ -146,6 +147,7 @@ git checkout -b dev upstream/dev
 3. When working on issues, create branches off of the newly created `dev` branch.
 
 **Update the dev branch with upstream changes**
+
 Update the branch with the latest changes using the following:
 ```
 git fetch upstream
