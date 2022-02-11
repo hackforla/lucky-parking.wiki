@@ -211,21 +211,21 @@ cd server/.envexample
 
 1. change file name from `.envexample` to `.env`
 
-##### Step 4c. setup AWS EC2 credentials to access the parking citation data database
+##### Step 4c. setup AWS EC2 credentials to access the parking citation data dev instance database
 
 go to your .ssh folder:
 ```bash
 cd
 cd .ssh
-touch lucky_ec2.pem
-nano lucky_ec2.pem
+touch lucky_ec2_dev.pem
+nano lucky_ec2_dev.pem
 ```
 
 1. ask team lead or fellow engineers for RSA private key, copy and paste into lucky_ec2.pem file
 
 1. change the access permissions of lucky_ec2.pem:
 ```bash
-chmod 400 lucky_ec2.pem
+chmod 400 lucky_ec2_dev.pem
 ```
 
 You should be ready to work on issue from this point onward. If more assistance needed, feel free to reach out to team lead or fellow engineers.
@@ -402,8 +402,8 @@ https://github.com/hackforla/lucky-parking/pulls and click on "New pull
 request". Please rename your pull request something descriptive i.e. "Adding graph pages".
 Also, since your changes are not in the hackforla/lucky-parking
 repository, you need to click the "compare across forks" link in the
-first paragraph to make your repository and your new branch
-available. Make sure to include pictures of any visual changes made to the site and document your edits on the pull request so that the reviewer can understand the changes made. Review the changes that will be included in the pull
+first paragraph to make your repository and your new branch is
+available. Additionally, make sure to select the `hackforla:dev` branch as the branch to make your changes against. Make sure to include pictures of any visual changes made to the site and document your edits on the pull request so that the reviewer can understand the changes made. Review the changes that will be included in the pull
 request and, if it fixes a specific issue, include `Fixes #140` in the
 pull request message so the issue will be closed automatically once
 your pull request is accepted and merged.
@@ -411,7 +411,7 @@ your pull request is accepted and merged.
 Once you have finished working on the issue you have chosen, commit
 the changes to your local branch (e.g. `221-fix-logo-width`).
 
-Important: After you completed your assignment and committed all of the changes, before moving onto your next issue and creating a new branch, you must leave your current branch and return to the `master` branch. From there you can checkout into a new branch. (This ensures you don’t accidentally include the changes from your previous branch in your new branch).
+Important: After you completed your assignment and committed all of the changes, before moving onto your next issue and creating a new branch, you must leave your current branch and return to the `dev` branch. From there you can checkout into a new branch. (This ensures you don’t accidentally include the changes from your previous branch in your new branch).
 
 Run the following command to return to the `dev` branch:
 
