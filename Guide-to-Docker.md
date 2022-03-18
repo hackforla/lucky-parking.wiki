@@ -1,3 +1,10 @@
+## **Table of Contents**
+- [**Prerequisites**](https://github.com/hackforla/lucky-parking/wiki/Guide-to-Docker#prerequisites)
+- [**Setting up Docker**](https://github.com/hackforla/lucky-parking/wiki/Guide-to-Docker#setting-up-docker)
+- [**Docker for developers**](https://github.com/hackforla/lucky-parking/wiki/Guide-to-Docker#docker-for-developers)
+- [**Docker for data science**](https://github.com/hackforla/lucky-parking/wiki/Guide-to-Docker#docker-for-data-science)
+- [**Common Docker and Docker-compose commands**](https://github.com/hackforla/lucky-parking/wiki/Guide-to-Docker#common-docker-and-docker-compose-commands)
+
 ## **Prerequisites**
 
 * Docker and Docker-compose installed (Docker Engine on Windows and Mac will have both cli installed, while Linux users will need to download them separately)
