@@ -30,6 +30,8 @@ Installing WSL2 on windows
 
 For developers, we use docker to replicate the backend environment locally/offline. This allows developers to work using the same environment, and avoid having to setup the database (via downloads, or sshing into an instance hosting it).
 
+*It should be noted that both production and staging environment do not use docker, and developers will only use docker for their local environment.*
+
 The docker-compose file for developers create a Node.js container and a PostgreSQL database container. The database container uses a SQL script to restore a copy of the database.
 
 The Node.js container is based on the [node:16-alpine image](https://hub.docker.com/_/node). This is a lightweight image that uses less memory and space, and has better performance, security and maintainability.
