@@ -1,7 +1,10 @@
 ## **Prerequisites**
 
-* Docker and Docker-compose installed (Docker engine on windows installs both docker and docker-compose cli)
+* Docker and Docker-compose installed (Docker Engine on Windows and Mac will have both cli installed, while Linux users will need to download them separately)
 * PGAdmin4 GUI to view database data
+* A local fork of the appropriate Lucky Parking branch
+    * `dev` for developers
+    * `citation-analysis` for data science
 * Create a db-backups directory in root of the lucky parking branch (master, dev, or citation-analysis) and download the SQL restore script from the google drive into the newly created directory (Lucky Parking Drive / psql-backups / lp-db-dev.sql)
 * Create a .env file in the root with the proper credentials and config (ask someone from the team to get this)
 
