@@ -8,6 +8,11 @@
 ## **Prerequisites**
 
 * Docker and Docker-compose installed (Docker Engine on Windows and Mac will have both cli installed, while Linux users will need to download them separately)
+* For Windows users only:
+    * Virtualization needs to be enabled
+    * WSL2 backend needs to be installed
+    * More info can be found [here](https://docs.docker.com/desktop/windows/install/)
+    * WSL2 installation guide from [medium](https://s1gr1d.medium.com/how-to-set-up-linux-on-windows-with-wsl-2-debe2a64d20d)
 * PGAdmin4 GUI to view database data
 * A local fork of the appropriate Lucky Parking branch
     * `dev` for developers
