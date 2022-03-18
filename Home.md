@@ -55,11 +55,13 @@
 ## Data Scientists' Guide:
 * [Data Team Responsibilities](Data-Team-Responsibilities)
 * [Data Team Contributing Guide](https://github.com/hackforla/lucky-parking/wiki/Data-Team-Contributing-Guide)
+* [Docker Guide](https://github.com/hackforla/lucky-parking/wiki/Guide-to-Docker)
 
 ## Developers' Guide:
 * [DEV Responsibilities](DEV-Responsibilities)
 * [Lucky Parking Developers' Contributing Guide](Developer-Contributing-Guide)
 * [Pull Request Review Guide](How-to-Review-Pull-Requests)
+* [Docker Guide](https://github.com/hackforla/lucky-parking/wiki/Guide-to-Docker)
 
 ## PM Guide
 * [PM Responsibilities](PM-Responsibilities)
