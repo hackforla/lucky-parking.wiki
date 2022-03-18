@@ -68,8 +68,8 @@ The PostgreSQL container is based on the [PostGIS image](https://registry.hub.do
 - It keeps the created volume, so any updates to the database will be kept.
 - Alternatively, you can run `docker-compose down -v` to delete the volume after stopping the container. This ensures that on the next startup, docker will rebuild the database based on the SQL script again, and any changes to the db before will be lost.
 
-## *Docker for data science*
-**This part is currently WIP because the docker for data science is currently incomplete**
+## **Docker for data science**
+*This part is currently WIP because the docker for data science is currently incomplete*
 
 The docker-compose file for the data science team creates a PostgreSQL database container. The database container uses a SQL script to restore a copy of the database.
 
