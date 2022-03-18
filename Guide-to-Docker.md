@@ -36,6 +36,9 @@ More on using Docker and the concepts of containerization:
 Installing WSL2 on windows:
 - https://docs.microsoft.com/en-us/windows/wsl/install-win10
 
+Alternatively, follow this guide for enabling virtualization and installing WSL2 on windows:
+- https://s1gr1d.medium.com/how-to-set-up-linux-on-windows-with-wsl-2-debe2a64d20d
+
 ## **Docker for developers**
 
 For developers, we use docker to replicate the backend environment locally/offline. This allows developers to work using the same environment, and avoid having to setup the database (via downloads, or sshing into an instance hosting it).
