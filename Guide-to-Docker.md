@@ -130,43 +130,43 @@ The PostgreSQL container is based on the [PostGIS image](https://registry.hub.do
 
 1. `docker-compose up --build`
 
-Docker will look for a docker-compose file in the current directory and run it. It will build a new container if it doesn't exist yet.
+    - Docker will look for a docker-compose file in the current directory and run it. It will build a new container if it doesn't exist yet.
 
 2. `docker-compose down`
 
-Stop the currently running container based on the docker-compose file in the current directory.
+    - Stop the currently running container based on the docker-compose file in the current directory.
 
 3. `docker-compose down -v`
 
-Same as #2, but any associated volumes will also be deleted. On the next build, the volume will be recreated from scratch.
+    - Same as #2, but any associated volumes will also be deleted. On the next build, the volume will be recreated from scratch.
 
 4. `docker volume ls`
 
-Lists the current volumes created by docker.
+    - Lists the current volumes created by docker.
 
 5. `docker volume prune`
 
-Prunes any orphaned volume. An orphaned volume is a volume that is not attached to any container.
+    - Prunes any orphaned volume. An orphaned volume is a volume that is not attached to any container.
 
 6. `docker image ls`
 
-Lists the current images downloaded by docker.
+    - Lists the current images downloaded by docker.
 
 7. `docker image prune`
 
-Prunes any orphaned images. Whenever docker-compose builds a new container, it also creates an associated image with it. It is a good idea
+    - Prunes any orphaned images. Whenever docker-compose builds a new container, it also creates an associated image with it. It is a good idea
 to prune these once in a while.
 
 8. `docker container ls`
 
-Lists the containers created by docker.
+    - Lists the containers created by docker.
 
 9. `docker container prune`
 
-Prunes any orphaned containers.
+    - Prunes any orphaned containers.
 
 10. `docker ps -a`
 
-Show currently running containers.
+    - Show currently running containers.
 
-And more to come...
+*And more to come...*
