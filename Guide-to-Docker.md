@@ -20,7 +20,7 @@ More on using Docker and the concepts of containerization:
 
 #### **Docker installation troubleshooting**
 
-If you are on Windows and get 'You are not allowed to use Docker, you must be in the "docker-users" group' as an error message, the following wiki page is a guide for solving te issue:
+If you are on Windows and get 'You are not allowed to use Docker, you must be in the "docker-users" group' as an error message, the following wiki page is a guide for solving the issue:
 - [Windows docker-users group error guide](https://github.com/hackforla/website/wiki/Adding-local-user-accounts-to-the-docker-users-group-on-Windows-10)
 
 Installing WSL2 on windows
@@ -29,6 +29,12 @@ Installing WSL2 on windows
 ## **Docker for developers**
 
 For developers, we use docker to replicate the backend environment locally/offline. This allows developers to work using the same environment, and avoid having to setup the database (via downloads, or sshing into an instance hosting it).
+
+The docker-compose file for developers create a Node.js container and a PostgreSQL database container. The database container uses a SQL script to restore a copy of the database.
+
+The Node.js container is based on the [node:16-alpine image](https://hub.docker.com/_/node). This is a lightweight image that uses less memory and space, and has better performance, security and maintainability.
+
+The PostgreSQL container is based on the [PostGIS image](https://registry.hub.docker.com/r/postgis/postgis/). This provides the base PostgreSQL image with PostGIS extensions installed.
 
 ### **Setup**
 1. Ensure the current branch has the latest updates from upstream
@@ -41,7 +47,7 @@ For developers, we use docker to replicate the backend environment locally/offli
 `cd server`
 
 6. There should be a `docker-compose.yml` file.
-    - If you look into the file, you should see the following line:
+    - If you look inside the file, you should see the following line:
 `- ../db-backups/lp-db-dev.sql:/docker-entrypoint-initdb.d/lp-db-dev.sql`
     - This tells Docker to look into the db-backups directory and run the SQL script on build. This essentially restores a backup of the database into the container.
 
@@ -49,10 +55,42 @@ For developers, we use docker to replicate the backend environment locally/offli
 
 `docker-compose up --build`
 
-- This launches a container with the following services: node.js and postgreSQL db
-- The node container mirrors the code under server, and any updated files will be replicated instantly on the docker container
-- Once the postgreSQL db is recreated, the node container will listen to it on port 5432
+- This launches a container with the following services: Node.js and PostgreSQL db
+- The node container mirrors the code files under the server directory. Any updated files will be replicated instantly on the docker container
+- Once the PostgreSQL db is recreated, the node container will listen to it on port 5432
     - You may see the node container fail to connect during the database restore process. It will reconnect at the end of that process.
+
+8. Once you are finished using the container, stop it
+
+`docker-compose down`
+    
+- This spins down the container, available to be used the next time you spin it up.
+- It keeps the created volume, so any updates to the database will be kept.
+- Alternatively, you can run `docker-compose down -v` to delete the volume after stopping the container. This ensures that on the next startup, docker will rebuild the database based on the SQL script again, and any changes to the db before will be lost.
+
+## *Docker for data science*
+**This part is currently WIP because the docker for data science is currently incomplete**
+
+The docker-compose file for the data science team creates a PostgreSQL database container. The database container uses a SQL script to restore a copy of the database.
+
+The PostgreSQL container is based on the [PostGIS image](https://registry.hub.docker.com/r/postgis/postgis/). This provides the base PostgreSQL image with PostGIS extensions installed.
+
+### **Setup**
+1. Ensure the current branch has the latest updates from upstream
+2. Go to root of the Lucky Parking source code directory under the `citation-analysis` branch
+3. Create a new directory called `db-backups`. This directory is part of the `.gitignore` file.
+4. Download the current available SQL database restore script into the newly created `db-backups` directory from the Lucky Parking admin drive.
+    - Lucky Parking Drive >> Lucky Parking Folder >> psql-backups >> lp-db-dev.sql
+5. While still in the root directory, check to see that there is a `docker-compose.yml` file.
+    - If you look inside the file, you should see the following line:
+`- ./db-backups/lp-db-dev.sql:/docker-entrypoint-initdb.d/lp-db-dev.sql`
+    - This tells Docker to look into the db-backups directory and run the SQL script on build. This essentially restores a backup of the database into the container.
+
+7. Run docker to launch the container
+
+`docker-compose up --build`
+
+- This launches a container with the following services: PostgreSQL db
 
 8. Once you are finished using the container, stop it
 
