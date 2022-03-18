@@ -151,7 +151,7 @@ to prune these once in a while.
 
 8. `docker container ls`
 
-Lists the current containers created by docker.
+Lists the containers created by docker.
 
 9. `docker container prune`
 
