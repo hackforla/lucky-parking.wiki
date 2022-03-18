@@ -21,12 +21,7 @@ More on using Docker and the concepts of containerization:
 
 * [Get started with Docker](https://docs.docker.com/get-started/)
 
-#### **Docker installation troubleshooting**
-
-If you are on Windows and get 'You are not allowed to use Docker, you must be in the "docker-users" group' as an error message, the following wiki page is a guide for solving the issue:
-- [Windows docker-users group error guide](https://github.com/hackforla/website/wiki/Adding-local-user-accounts-to-the-docker-users-group-on-Windows-10)
-
-Installing WSL2 on windows
+Installing WSL2 on windows:
 - https://docs.microsoft.com/en-us/windows/wsl/install-win10
 
 ## **Docker for developers**
