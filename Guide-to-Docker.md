@@ -49,18 +49,18 @@ For developers, we use docker to replicate the backend environment locally/offli
 
 `docker-compose up --build`
 
-    - This launches a container with the following services: node.js and postgreSQL db
-    - The node container mirrors the code under server, and any updated files will be replicated instantly on the docker container
-    - Once the postgreSQL db is recreated, the node container will listen to it on port 5432
-        - You may see the node container fail to connect during the database restore process. It will reconnect at the end of that process.
+- This launches a container with the following services: node.js and postgreSQL db
+- The node container mirrors the code under server, and any updated files will be replicated instantly on the docker container
+- Once the postgreSQL db is recreated, the node container will listen to it on port 5432
+    - You may see the node container fail to connect during the database restore process. It will reconnect at the end of that process.
 
 8. Once you are finished using the container, stop it
 
 `docker-compose down`
     
-    - This spins down the container, available to be used the next time you spin it up.
-    - It keeps the created volume, so any updates to the database will be kept.
-    - Alternatively, you can run `docker-compose down -v` to delete the volume after stopping the container. This ensures that on the next startup, docker will rebuild the database based on the SQL script again, and any changes to the db before will be lost.
+- This spins down the container, available to be used the next time you spin it up.
+- It keeps the created volume, so any updates to the database will be kept.
+- Alternatively, you can run `docker-compose down -v` to delete the volume after stopping the container. This ensures that on the next startup, docker will rebuild the database based on the SQL script again, and any changes to the db before will be lost.
 
 
 ## **Common Docker and Docker-compose commands:**
