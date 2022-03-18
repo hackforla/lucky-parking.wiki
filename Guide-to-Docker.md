@@ -93,13 +93,13 @@ The PostgreSQL container is based on the [PostGIS image](https://registry.hub.do
 `- ./db-backups/lp-db-dev.sql:/docker-entrypoint-initdb.d/lp-db-dev.sql`
     - This tells Docker to look into the db-backups directory and run the SQL script on build. This essentially restores a backup of the database into the container.
 
-7. Run docker to launch the container
+7. Open the terminal on the root Lucky Parking directory and run the following command to launch the container:
 
 `docker-compose up --build`
 
 - This launches a container with the following services: PostgreSQL db
 
-8. Once you are finished using the container, stop it
+8. Once you are finished using the container, run the following command to stop it:
 
 `docker-compose down`
     
