@@ -66,7 +66,11 @@ The PostgreSQL container is based on the [PostGIS image](https://registry.hub.do
 `- ../db-backups/lp-db-dev.sql:/docker-entrypoint-initdb.d/lp-db-dev.sql`
     - This tells Docker to look into the db-backups directory and run the SQL script on build. This essentially restores a backup of the database into the container.
 
-7. Run docker to launch the container
+7. In the same directory, there should be a `.env` file
+    - If not, create one and get the proper variables from a team member
+    - This `.env` file is part of `.gitignore`
+
+8. Run docker to launch the container
 
 `docker-compose up --build`
 
@@ -75,7 +79,7 @@ The PostgreSQL container is based on the [PostGIS image](https://registry.hub.do
 - Once the PostgreSQL db is recreated, the node container will listen to it on port 5432
     - You may see the node container fail to connect during the database restore process. It will reconnect at the end of that process.
 
-8. Once you are finished using the container, stop it
+9. Once you are finished using the container, stop it
 
 `docker-compose down`
     
@@ -100,6 +104,10 @@ The PostgreSQL container is based on the [PostGIS image](https://registry.hub.do
     - If you look inside the file, you should see the following line:
 `- ./db-backups/lp-db-dev.sql:/docker-entrypoint-initdb.d/lp-db-dev.sql`
     - This tells Docker to look into the db-backups directory and run the SQL script on build. This essentially restores a backup of the database into the container.
+
+6. In the same root directory, there should be a `.env` file
+    - If not, create one and get the proper variables from a team member
+    - This `.env` file is part of `.gitignore`
 
 7. Open the terminal on the root Lucky Parking directory and run the following command to launch the container:
 
