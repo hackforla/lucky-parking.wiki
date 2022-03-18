@@ -1,4 +1,4 @@
-### Prerequisites
+## **Prerequisites**
 
 * Docker and Docker-compose installed (Docker engine on windows installs both docker and docker-compose cli)
 * PGAdmin4 GUI to view database data
@@ -6,7 +6,7 @@
 * Create a .env file in the root with the proper credentials and config (ask someone from the team to get this)
 
 
-### **Setting up Docker**
+## **Setting up Docker**
 
 Docker is the recommended approach to quickly getting started with local development. Docker helps create a local/offline environment of almost anything (source code, database, etc) on your computer.
 
@@ -26,7 +26,44 @@ If you are on Windows and get 'You are not allowed to use Docker, you must be in
 Installing WSL2 on windows
 - https://docs.microsoft.com/en-us/windows/wsl/install-win10
 
-### Common Docker and Docker-compose commands:
+## **Docker for developers**
+
+For developers, we use docker to replicate the backend environment locally/offline. This allows developers to work using the same environment, and avoid having to setup the database (via downloads, or sshing into an instance hosting it).
+
+### **Setup**
+1. Ensure the current branch has the latest updates from upstream
+2. Go to root of the Lucky Parking source code directory
+3. Create a new directory called `db-backups`. This directory is part of the `.gitignore` file.
+4. Download the current available SQL database restore script into the newly created `db-backups` directory from the Lucky Parking admin drive.
+    - Lucky Parking Drive >> Lucky Parking Folder >> psql-backups >> lp-db-dev.sql
+5. Go to the server directory
+
+`cd server`
+
+6. There should be a `docker-compose.yml` file.
+    - If you look into the file, you should see the following line:
+`- ../db-backups/lp-db-dev.sql:/docker-entrypoint-initdb.d/lp-db-dev.sql`
+    - This tells Docker to look into the db-backups directory and run the SQL script on build. This essentially restores a backup of the database into the container.
+
+7. Run docker to launch the container
+
+`docker-compose up --build`
+
+    - This launches a container with the following services: node.js and postgreSQL db
+    - The node container mirrors the code under server, and any updated files will be replicated instantly on the docker container
+    - Once the postgreSQL db is recreated, the node container will listen to it on port 5432
+        - You may see the node container fail to connect during the database restore process. It will reconnect at the end of that process.
+
+8. Once you are finished using the container, stop it
+
+`docker-compose down`
+    
+    - This spins down the container, available to be used the next time you spin it up.
+    - It keeps the created volume, so any updates to the database will be kept.
+    - Alternatively, you can run `docker-compose down -v` to delete the volume after stopping the container. This ensures that on the next startup, docker will rebuild the database based on the SQL script again, and any changes to the db before will be lost.
+
+
+## **Common Docker and Docker-compose commands:**
 
 *Note:* For linux users, docker and docker-compose needs to be preceded with `sudo`
 
