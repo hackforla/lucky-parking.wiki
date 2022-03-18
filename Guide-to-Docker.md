@@ -157,4 +157,8 @@ Lists the current containers created by docker.
 
 Prunes any orphaned containers.
 
+10. `docker ps -a`
+
+Show currently running containers.
+
 And more to come...
