@@ -169,4 +169,8 @@ to prune these once in a while.
 
     - Show currently running containers.
 
+11. `docker kill $(docker ps -a)`
+
+    - Kill all running containers.
+
 *And more to come...*
