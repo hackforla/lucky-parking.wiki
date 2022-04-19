@@ -25,9 +25,8 @@
 
 * Read the [Project One Sheet]
 * Join the [#lucky-parking] slack channel and introduce yourself
-* Accept your [Google Drive] invite to access the shared folder and begin reviewing the content.
+* The PM will add you to the [Google Drive] for the project.
 * Add yourself to the [Team Roster]. Then, Slack our channel with "Added to Roster".
-* Enable Two Factor Authentication on your Github Account - Refer to [Hack for LA's 2FA Guide].
 * Review our [Project Management Board], [UI/UX Board], and [Development Project Board] to get familiar with current initiatives.
 
 
