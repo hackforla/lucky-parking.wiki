@@ -24,7 +24,6 @@
 # Getting Started
 
 * Read the [Project One Sheet]
-* Slack [Greg Pawin] asking if there is available volunteer opportunities.
 * Join the [#lucky-parking] slack channel and introduce yourself
 * Accept your [Google Drive] invite to access the shared folder and begin reviewing the content.
 * Add yourself to the [Team Roster]. Then, Slack our channel with "Added to Roster".
