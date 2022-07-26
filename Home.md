@@ -23,7 +23,7 @@
 
 # Getting Started
 
-* Read the [Project One Sheet]; This is old and needs to be replaced
+* Read the [Project One Sheet]; _This is old and will be replaced_
 * Join the [#lucky-parking] slack channel and introduce yourself
 * The PM will add you to the [Google Drive] for the project.
 * Add yourself to the [Team Roster]. Then, Slack our channel with "Added to Roster".
