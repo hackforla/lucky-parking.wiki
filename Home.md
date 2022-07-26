@@ -11,7 +11,7 @@
 [Zoom]: https://codeforamerica.zoom.us/j/96776399388?pwd=M3pucHFTN1RJZjg2YlpHZHlYd1ZUQT09
 
 
-# Welcome to the lucky-parking wiki!
+# Welcome to the Lucky-Parking wiki!
 
 # Objectives
 
@@ -28,6 +28,9 @@
 * The PM will add you to the [Google Drive] for the project.
 * Add yourself to the [Team Roster]. Then, Slack our channel with "Added to Roster".
 * Review our [Project Management Board], [UI/UX Board], and [Development Project Board] to get familiar with current initiatives.
+
+# Team Docs
+Roadmap
 
 
 # Team meetings
