@@ -36,6 +36,8 @@
 
 [User Journey Maps](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=1665%3A9047)
 
+[Empathy Maps](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=731%3A220)
+
 # Team meetings
 
 * Team meets weekly on Monday's 6pm - 7pm PST via [Zoom].
