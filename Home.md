@@ -38,6 +38,8 @@
 
 [Empathy Maps](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=731%3A220)
 
+[Low Fidelity Prototype](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=731%3A219)
+
 # Team meetings
 
 * Team meets weekly on Monday's 6pm - 7pm PST via [Zoom].
