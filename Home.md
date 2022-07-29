@@ -30,6 +30,9 @@
 * Review our [Project Management Board], [UI/UX Board], and [Development Project Board] to get familiar with current initiatives.
 
 # Team Docs
+
+Product Vision: _In development_
+
 [Product Roadmap](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=731%3A218)
 
 [User Personas](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=1665%3A8972)
