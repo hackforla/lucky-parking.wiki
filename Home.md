@@ -24,8 +24,10 @@
 # Getting Started
 
 * Read the [Project One Sheet]; _This is old and will be replaced_
-* Join the [#lucky-parking] slack channel and introduce yourself
-* The PM will add you to the [Google Drive] for the project.
+
+You will need to attend a volunteer onboarding session which is run very 2 weeks.
+[Sign up here:](https://www.meetup.com/hackforla/)
+
 * Add yourself to the [Team Roster]. Then, Slack our channel with "Added to Roster".
 * Review our [Project Management Board], [UI/UX Board], and [Development Project Board] to get familiar with current initiatives.
 
