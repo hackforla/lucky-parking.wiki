@@ -21,11 +21,11 @@
 * Create inclusive opportunities for professional development
 
 
-# Getting Started
+# Want to join us?
 
 * Read the [Project One Sheet]; _This is old and will be replaced_
 
-You will need to attend a volunteer onboarding session which is run very 2 weeks.
+You will then need to attend a volunteer onboarding session which is run very 2 weeks.
 [Sign up here:](https://www.meetup.com/hackforla/)
 
 * Add yourself to the [Team Roster]. Then, Slack our channel with "Added to Roster".
