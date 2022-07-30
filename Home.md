@@ -23,9 +23,9 @@
 
 # Want to join us?
 
-* Read the [Project One Sheet]; _This is old and will be replaced_
+* Step 1: Read the [Project One Sheet]; _This is old and will be replaced_
 
-You will then need to attend a volunteer onboarding session which is run very 2 weeks.
+* Step 2: You will then need to attend a volunteer onboarding session which is run very 2 weeks.
 [Sign up here](https://www.meetup.com/hackforla/)
 
 * Add yourself to the [Lucky Parking Team Roster](https://docs.google.com/spreadsheets/d/1wsHeQrQNhOdjv5zl_xCcvbXo9OEFWddDPXCyxzs2EfQ/edit#gid=1045741912). Then, Slack our channel with "Added to Roster".
