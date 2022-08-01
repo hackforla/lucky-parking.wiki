@@ -41,6 +41,8 @@ Video of our MVP - _will post here later_
 
 [Product Strategy](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit)
 
+Our Stakeholders - _will be posted later_
+
 [User Personas](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=1665%3A8972)
 
 [User Journey Maps](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=1665%3A9047)
