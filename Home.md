@@ -35,6 +35,8 @@
 
 Product Vision: _In development_
 
+Video of our MVP - _will post here later_
+
 [Product Roadmap](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=731%3A218)
 
 [User Personas](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=1665%3A8972)
