@@ -33,7 +33,7 @@
 
 # Team Docs
 
-[Product Vision](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit)
+[Product Vision, page 2](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit)
 
 [Video of our Product History and our MVP](https://drive.google.com/file/d/1pLOU52bGF-DTGxiPZUmlW3EG71Ky5Bo2/view?usp=sharing)
 
