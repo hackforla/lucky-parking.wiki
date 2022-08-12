@@ -25,7 +25,7 @@
 
 * Step 1: Read the [Project One Sheet]; _This is old and will be replaced_
 
-* Step 2: You will then need to attend a volunteer onboarding session which is run very 2 weeks.
+* Step 2: Attend a volunteer onboarding session which is run very 2 weeks via Meetup.
 [Sign up here](https://www.meetup.com/hackforla/)
 
 * Add yourself to the [Lucky Parking Team Roster](https://docs.google.com/spreadsheets/d/1rtou2FkVwKV7-2RKiRDXb2uAq_w0jHakFydzUhoW2dU/edit#gid=1467771315). Then, Slack our channel with "Added to Roster".
