@@ -28,7 +28,9 @@
 * Step 2: Attend a volunteer onboarding session which is run very 2 weeks via Meetup.
 [Sign up here](https://www.meetup.com/hackforla/)
 
-* Add yourself to the [Lucky Parking Team Roster](https://docs.google.com/spreadsheets/d/1rtou2FkVwKV7-2RKiRDXb2uAq_w0jHakFydzUhoW2dU/edit#gid=1467771315). Then, Slack our channel with "Added to Roster".
+* Step 3: Attend some of our meetings as an observer.  
+
+* Step 4: If you want to join the team.Add yourself to the [Lucky Parking Team Roster](https://docs.google.com/spreadsheets/d/1rtou2FkVwKV7-2RKiRDXb2uAq_w0jHakFydzUhoW2dU/edit#gid=1467771315). Then, Slack our channel with "Added to Roster".
 * Review our [Project Management Board], [UI/UX Board], and [Development Project Board] to get familiar with current initiatives.
 
 # Team Docs
