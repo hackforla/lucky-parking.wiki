@@ -69,23 +69,28 @@ Our Stakeholders - _will be posted later_
 
 ## Research Guide
 * [UX Responsibilities](UX-Responsibilities)
+* [Hack for LA Story Pointing: ](https://github.com/hackforla/product-management/wiki/Size-Labels)
 
 ## UX/UI Guide
 * [UI Responsibilities](UI-Responsibilities)
+* [Hack for LA Story Pointing: ](https://github.com/hackforla/product-management/wiki/Size-Labels)
 
 ## Data Scientists' Guide:
 * [Data Team Responsibilities](Data-Team-Responsibilities)
 * [Data Team Contributing Guide](https://github.com/hackforla/lucky-parking/wiki/Data-Team-Contributing-Guide)
 * [Docker Guide](https://github.com/hackforla/lucky-parking/wiki/Guide-to-Docker)
+* [Hack for LA Story Pointing: ](https://github.com/hackforla/product-management/wiki/Size-Labels)
 
 ## Developers' Guide:
 * [DEV Responsibilities](DEV-Responsibilities)
 * [Lucky Parking Developers' Contributing Guide](Developer-Contributing-Guide)
 * [Pull Request Review Guide](How-to-Review-Pull-Requests)
 * [Docker Guide](https://github.com/hackforla/lucky-parking/wiki/Guide-to-Docker)
+* [Hack for LA Story Pointing: ](https://github.com/hackforla/product-management/wiki/Size-Labels)
 
 ## PM Guide
 * [PM Responsibilities](PM-Responsibilities)
+* [Hack for LA Story Pointing: ](https://github.com/hackforla/product-management/wiki/Size-Labels)
 
 # Leaving the project
 • [Handing Over Responsibilities](Offboarding-Checklist)
