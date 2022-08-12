@@ -89,7 +89,8 @@ Our Stakeholders - _will be posted later_
 * [Hack for LA Story Pointing ](https://github.com/hackforla/product-management/wiki/Size-Labels)
 
 ## PM Guide
-* [PM Responsibilities](PM-Responsibilities)
+* [Hack for LA PM Guide](https://github.com/hackforla/product-management)
+* [PM Responsibilities - old](PM-Responsibilities)
 * [Hack for LA Story Pointing ](https://github.com/hackforla/product-management/wiki/Size-Labels)
 
 # Leaving the project
