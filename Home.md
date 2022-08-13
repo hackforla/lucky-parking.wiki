@@ -39,7 +39,7 @@
 
 [Video of our Product History and our MVP](https://drive.google.com/file/d/1pLOU52bGF-DTGxiPZUmlW3EG71Ky5Bo2/view?usp=sharing)
 
-[Product Roadmap](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=731%3A218)
+[Product Roadmap, page 7](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit)
 
 [Product Strategy](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit)
 
