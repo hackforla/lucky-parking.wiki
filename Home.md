@@ -43,7 +43,7 @@
 
 [Product Strategy](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit)
 
-Our Stakeholders - _will be posted later_
+[Our Stakeholders, page 8](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit#)
 
 [User Personas](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=1665%3A8972)
 
