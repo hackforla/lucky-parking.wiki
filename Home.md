@@ -63,7 +63,7 @@
 # Lucky Parking Product Journey
 
 ## Important decision we made as a team
-* [Lucky Parking Meeting Minute](https://drive.google.com/file/d/1g5DmbiQrfxi8F8Vaj6fHjp1X1AnP2Acl/view)
+* [Lucky Parking Meeting Minute](https://github.com/hackforla/lucky-parking/issues/375)
 * [Lucky Parking Product Journey](Lucky-Parking-Product-Journey)
 
 
