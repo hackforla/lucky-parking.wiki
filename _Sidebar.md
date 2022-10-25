@@ -19,7 +19,6 @@
 
 <br>
 
-+ **[Lucky Parking Meeting Minutes](https://drive.google.com/file/d/1g5DmbiQrfxi8F8Vaj6fHjp1X1AnP2Acl/view)**
 + **[Lucky Parking Product Journey](Lucky-Parking-Product-Journey)**
 
 </details>
