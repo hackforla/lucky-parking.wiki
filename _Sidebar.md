@@ -3,6 +3,15 @@
 **Click the arrow below each category to view links** (or view original alphabetical list by clicking "Pages" above) :
 
 ## Research
+<details>
+<summary>Pre 2022 Research</summary>
+
+<br>
+
++ **[Lucky Parking Meeting Minutes](https://drive.google.com/file/d/1g5DmbiQrfxi8F8Vaj6fHjp1X1AnP2Acl/view)**
++ **[Lucky Parking Product Journey](Lucky-Parking-Product-Journey)**
+
+</details>
 
 
 ## Onboarding Guides
