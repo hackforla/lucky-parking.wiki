@@ -4,7 +4,7 @@
 
 ## Research
 <details>
-<summary>Pre 2022 Research</summary>
+<summary>Research up to Dec 31, 2022</summary>
 
 <br>
 
