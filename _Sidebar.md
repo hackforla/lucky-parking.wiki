@@ -72,7 +72,7 @@
 
 <br>
 
-+ **[PM Responsibilities](PM-Responsibilities)**
+
 
 </details>
 
