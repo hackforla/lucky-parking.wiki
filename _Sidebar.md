@@ -15,11 +15,11 @@
 </details>
 
 <details>
-<summary>Research after Dec 31, 2022</summary>
+<summary>Research after Jan 1, 2023</summary>
 
 <br>
 
-+ **[Overview](https://github.com/hackforla/lucky-parking/wiki/Overview)**
++ **[Research Plan 1](https://github.com/hackforla/lucky-parking/wiki/Overview)**
 
 </details>
 
