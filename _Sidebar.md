@@ -19,7 +19,7 @@
 
 <br>
 
-+ **[Research Plan 1](https://github.com/hackforla/lucky-parking/wiki/Overview)**
++ [Research Plan and Goals Template](https://github.com/hackforla/internship/wiki/Intern-Research-Plans-and-Goals)
 
 </details>
 
