@@ -1,9 +1,9 @@
 ### Research Plans & Goals
 Below we have detailed all of the research we intend to perform.
 
-| Name of Research | Goal             | Length           | Frequency        | Day              | Plan(link)       | Survey/Script    |
-| ---------------- | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
-| Contextual Inquiry | something  | X days? | Once | TBD | Research Plan Template | a template |
-| Ethnography | something  | X days? | Once | TBD | Research Plan 1 | a template |
+| Name of Research | Goal             | Research Roadmap(link)   | Research Plan(link) | Research Report(link) |
+| ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
+| Something        | something        | Research Roadmap Template | Research Plan 1| Research Report 1 |
+
 
 
