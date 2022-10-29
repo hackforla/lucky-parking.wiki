@@ -10,7 +10,7 @@
 
 <br>
 
-+ **[UX Research](https://drive.google.com/drive/folders/1mMC9GRjD76IQCAcjw-z-2czSWPjk6BR5?usp=sharing)**
++ **[UX Research - Google Drive](https://drive.google.com/drive/folders/1mMC9GRjD76IQCAcjw-z-2czSWPjk6BR5?usp=sharing)**
 
 </details>
 
