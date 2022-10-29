@@ -10,7 +10,7 @@
 
 <br>
 
-+ **[UX Research - Google Drive](https://drive.google.com/drive/folders/1mMC9GRjD76IQCAcjw-z-2czSWPjk6BR5?usp=sharing)**
++ [UX Research - Google Drive](https://drive.google.com/drive/folders/1mMC9GRjD76IQCAcjw-z-2czSWPjk6BR5?usp=sharing)**
 
 </details>
 
@@ -19,7 +19,7 @@
 
 <br>
 
- [Research Plan and Goals](https://github.com/hackforla/lucky-parking/wiki/Research-Plans-and-Goals#research-plans--goals)
+ + [Research Plan and Goals](https://github.com/hackforla/lucky-parking/wiki/Research-Plans-and-Goals#research-plans--goals)
 
 </details>
 
