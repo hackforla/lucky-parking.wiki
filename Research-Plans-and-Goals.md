@@ -4,7 +4,7 @@ Below we have detailed all of the research we intend to perform.
 | Name of Research | Goal             | [Research Roadmap (Template)](https://docs.google.com/document/d/1_4ihjsfKFiRNEZQnlihhRMYwPaM7WoSZNauY3GTbdpI/template/preview)   | [Research Plan (Template)](https://docs.google.com/document/d/1SDW6n086PnSrrVSmPgQZWhlkz5_yC70vDvp7Lx7u0Wo/template/preview) | [Research Report (Template)](https://docs.google.com/document/d/16GP2QU_41dOBBadLUxEurdHh3FjzbkRMKTScr66pSIQ/template/preview) |
 | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
 | Something        | something        | Research Roadmap Template | <ul><li>Research Plan 1</li><li>Research Plan 2</li></ul> | Research Report 1 |
-| GTM        | Obtain list of GTM Panelists   | Research Roadmap Template | <ul><li>Research Plan 1</li><li>Research Plan 2</li></ul> | Research Report 1 |
+| GTM        | Obtain list of GTM Panelists   | Research Roadmap Template | <ul><li>Research Plan 1</li></ul> | Research Report 1 |
 
 
 
