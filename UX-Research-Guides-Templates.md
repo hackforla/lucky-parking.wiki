@@ -26,5 +26,5 @@
 
 ### External Resources
 * [Code for America Guide on Qualitative Research](https://info.codeforamerica.org/qualitative-research)
-* [Code for America Brigade Organizer's Playbook] https://docs.google.com/document/d/18piMcr9mSBXauTyhSeuFnE_UKrZLhMv1C8byLJRkJ64/edit#heading=h.mmuzn9vvc61o)
+* [Code for America Brigade Organizer's Playbook] (https://docs.google.com/document/d/18piMcr9mSBXauTyhSeuFnE_UKrZLhMv1C8byLJRkJ64/edit#heading=h.mmuzn9vvc61o)
 
