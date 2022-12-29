@@ -15,7 +15,7 @@
 #### Google Sheet templates
 * _Not applicable as of yet_
 
-### Issue Templates
+#### Issue Templates
 * _Not applicable as of yet_
 
 ### Hack for LA Guides (all WIP)
