@@ -5,9 +5,10 @@ Research & Discovery is fundamental to developing government services that bette
 Our research seeks to inspire action against real world problems facing humans. 
 We believe that the best-planned, most insightful research is worth little if the problems it finds are never addressed, or the opportunities it reveals go unrealized.
 
-For Lucky Parking, uur research approach is:
+For Lucky Parking, our research approach is:
 * humble
 * comfortable with uncertainty
+* **swift**
 * **actionable**
 
 From interviews and in-person observations at the start of a project, to creating journey maps that describe needs and pain points, all the way through to usability testing, qualitative research ensures that we build the right thing at the right time for the people who need it most
