@@ -1,7 +1,7 @@
 ### Lucky Parking Design Process Overview
 * [Design Process Overview](https://github.com/hackforla/internship/wiki/Design-Process-Overview) - _this is a sample, it should look something like this when completed_
 
-### Lucky Parking UX Research Guides Templates
+### Lucky Parking UX Research Guides & Templates
 
 ### Google Doc templates
 
