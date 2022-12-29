@@ -19,6 +19,15 @@
 * _Not applicable as of yet_
 
 ### Hack for LA Guides (all WIP)
+* [Template: Conducting a Peer Review](https://github.com/hackforla/UI-UX/wiki/How-to-Conduct-a-Peer-Review)
+
+* [Create a Guide: Synthesizing Research](https://github.com/hackforla/UI-UX/issues/46)
+
+* [Guide: How to Present Your Work (UX Research)](https://github.com/hackforla/UI-UX/issues/24)
+
+* [Guide: HOW TO - WRITE A RESEARCH PLAN](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/edit#heading=h.c8tc614ce3iu)
+
+
 
 
 | Name of Research | Goal             | [Research Roadmap (Template)](https://docs.google.com/document/d/1_4ihjsfKFiRNEZQnlihhRMYwPaM7WoSZNauY3GTbdpI/template/preview)   | [Research Plan (Template)](https://docs.google.com/document/d/1SDW6n086PnSrrVSmPgQZWhlkz5_yC70vDvp7Lx7u0Wo/template/preview) | [Research Report (Template)](https://docs.google.com/document/d/16GP2QU_41dOBBadLUxEurdHh3FjzbkRMKTScr66pSIQ/template/preview) |
