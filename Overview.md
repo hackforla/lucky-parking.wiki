@@ -2,7 +2,11 @@ At Code for America, we seek to understand the beliefs, needs, and values of peo
 
 Research & Discovery is fundamental to developing government services that better and more equitably meet the needs of communities. Raising the bar on research raises the bar on quality and effectiveness for everything we seek to do
 
-The purpose of this section is to function as an up to date repository of all of Lucky Parking's research so that anyone can access the raw data, knowledge, institutional knowledge, and key insights. 
+The purpose of this section is to function as an up to date repository of all of Lucky Parking's research so that anyone can access our:
+* raw data
+* knowledge
+* institutional knowledge, and 
+* key insights
 
 Additionally, this will reduce the time it takes for new team members to get up to speed.
 
