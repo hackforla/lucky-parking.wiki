@@ -2,6 +2,7 @@
 Below we have detailed all of the research we intend to perform.
 
 ### Lucky Parking Design Process Overview
+* [Design Process Overview](https://github.com/hackforla/internship/wiki/Design-Process-Overview) - _this is a sample, it should look something like this when completed_
 
 ### Lucky Parking UX Research Guides Templates
 
