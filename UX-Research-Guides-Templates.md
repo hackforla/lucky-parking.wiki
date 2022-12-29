@@ -8,6 +8,17 @@
 * WIKI Template for Research Roadmap - _to be determined_
 
 #### Google Doc templates
+* Lucky Parking: Template: Report Template
+* Lucky Parking: Template: Research Roadmap
+* Lucky Parking: Template: Research Plan
+
+#### Google Sheet templates
+* _Not applicable as of yet_
+
+### Issue Templates
+* _Not applicable as of yet_
+
+### Hack for LA Guides (all WIP)
 
 
 | Name of Research | Goal             | [Research Roadmap (Template)](https://docs.google.com/document/d/1_4ihjsfKFiRNEZQnlihhRMYwPaM7WoSZNauY3GTbdpI/template/preview)   | [Research Plan (Template)](https://docs.google.com/document/d/1SDW6n086PnSrrVSmPgQZWhlkz5_yC70vDvp7Lx7u0Wo/template/preview) | [Research Report (Template)](https://docs.google.com/document/d/16GP2QU_41dOBBadLUxEurdHh3FjzbkRMKTScr66pSIQ/template/preview) |
