@@ -24,5 +24,7 @@
 * [Guide: How to Present Your Work (UX Research)](https://github.com/hackforla/UI-UX/issues/24)
 * [Guide: HOW TO - WRITE A RESEARCH PLAN](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/edit#heading=h.c8tc614ce3iu)
 
-
+### External Resources
+* [Code for America Guide on Qualitative Research](https://info.codeforamerica.org/qualitative-research)
+* [Code for America Brigade Organizer's Playbook] https://docs.google.com/document/d/18piMcr9mSBXauTyhSeuFnE_UKrZLhMv1C8byLJRkJ64/edit#heading=h.mmuzn9vvc61o)
 
