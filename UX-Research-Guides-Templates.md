@@ -8,7 +8,7 @@
 * WIKI Template for Research Roadmap - _to be determined_
 
 #### Google Doc templates
-* [Lucky Parking: Template: Report Template - wip](https://docs.google.com/document/d/1RqUZKkmCjC-U5QyILwp9rdAj8bwRtw60YqGXtQMzUGg/edit)
+* [Lucky Parking: Template: Report Template - _wip_](https://docs.google.com/document/d/1RqUZKkmCjC-U5QyILwp9rdAj8bwRtw60YqGXtQMzUGg/edit)
 * Lucky Parking: Template: Research Roadmap
 * Lucky Parking: Template: Research Plan
 
