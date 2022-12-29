@@ -10,7 +10,7 @@
 #### Google Doc templates
 * [Lucky Parking: Template: Report Template - _wip_](https://docs.google.com/document/d/1RqUZKkmCjC-U5QyILwp9rdAj8bwRtw60YqGXtQMzUGg/edit)
 * [Lucky Parking: Template: Research Roadmap - _wip_](https://docs.google.com/document/d/1CvDNhsRPJ_hFoACHixExxrmzxQJAEbdtsAJyj792D7g/edit)
-* Lucky Parking: Template: Research Plan
+* [Lucky Parking: Template: Research Plan - _wip_](https://docs.google.com/document/d/10a8TyPLPiTJteHoUDvNX59v-E71lFCYpNzzERW7Up94/edit)
 
 #### Google Sheet templates
 * _Not applicable as of yet_
