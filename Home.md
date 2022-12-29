@@ -26,7 +26,7 @@
 * Step 1: Read the [Project One Sheet]; _This is old and will be replaced_
 
 * Step 2: Attend a volunteer onboarding session which is run very 2 weeks via Meetup.
-[Sign up here](https://www.meetup.com/hackforla/)
+[Sign up here](https://www.hackforla.org/getting-started)
 
 * Step 3: Attend some of our meetings as an observer.  
 
