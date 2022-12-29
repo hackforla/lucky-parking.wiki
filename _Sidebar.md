@@ -19,9 +19,9 @@
 
 <br>
 
- + [Templates](https://github.com/hackforla/internship/wiki/UX-Research-Guides-Templates)
-+ [UX Research Guides Templates](https://github.com/hackforla/lucky-parking/wiki/UX-Research-Guides-Templates)
- + [Research Plan and Goals](https://github.com/hackforla/lucky-parking/wiki/Research-Plans-and-Goals#research-plans--goals)
++ [UX Research Guides & Templates](https://github.com/hackforla/lucky-parking/wiki/UX-Research-Guides-Templates)
++ [Research Plan and Goals](https://github.com/hackforla/lucky-parking/wiki/Research-Plans-and-Goals#research-plans--goals)
++ [Templates](https://github.com/hackforla/internship/wiki/UX-Research-Guides-Templates)
 
 </details>
 
