@@ -3,7 +3,7 @@
 **Click the arrow below each category to view links** (or view original alphabetical list by clicking "Pages" above) :
 
 ## Research and Discovery
-[Research and Discovery Overview](https://github.com/hackforla/lucky-parking/wiki/Overview)
+[Research and Discovery Overview](https://github.com/hackforla/lucky-parking/wiki/Research-and-Discovery-Overview)
 
 <details>
 <summary>Research up to Dec 31, 2022</summary>
