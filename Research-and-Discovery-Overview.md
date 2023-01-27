@@ -11,7 +11,7 @@ _**For Lucky Parking,**_ our research approach is:
 * **swift**
 * **actionable**
 
-> > **Research --> Test --> Build --> Test --> Learn --> Iterate**
+**Research --> Test --> Build --> Test --> Learn --> Iterate**
 
 From interviews and in-person observations at the start of a project, to creating journey maps that describe needs and pain points, all the way through to usability testing, qualitative research ensures that we build the right thing at the right time for the people who need it most
 
