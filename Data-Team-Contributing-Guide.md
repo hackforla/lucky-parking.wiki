@@ -1,6 +1,6 @@
 # Getting Started
 
-The dataset that our project is built around is the [City of Los Angeles parking citation open dataset](https://data.lacity.org/A-Well-Run-City/Parking-Citations/wjz9-h9np). They have an [API that you can fetch data](https://dev.socrata.com/foundry/data.lacity.org/wjz9-h9np) from.
+The dataset that our project is built around is the [City of Los Angeles parking citation open dataset](https://data.lacity.org/Transportation/Parking-Citations/4f5p-udkv). They have an [API that you can fetch data](https://dev.socrata.com/foundry/data.lacity.org/4f5p-udkv) from.
 
 The fastest way to get started analyzing the Los Angeles parking citation dataset is to open the [citation analysis branch's notebook folder ](https://github.com/hackforla/lucky-parking/tree/citation-analysis/notebooks)in [Google Colab](https://colab.research.google.com/). To load data from Lucky Parking's Google Drive, reach out to a Lucky Parking project lead and have them add your email to the Lucky Parking Google Drive.
 
