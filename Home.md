@@ -1,5 +1,5 @@
 <!-- Links -->
-[Project One Sheet]: https://docs.google.com/document/d/1wKe_zq1El-fWpn6kYA_9X0ej3Pic0HxLeX-e-S9Mz0Y
+[Project One Sheet]:https://docs.google.com/document/d/1JypYLW-Yuc1CzwpxgqfcqzLTIrjCfne7ZJAC8swnVj4/edit?tab=t.0
 [Greg Pawin]: https://hackforla.slack.com/archives/D01V2SGE5DY
 [#lucky-parking]: https://hackforla.slack.com/archives/CPFDMSV6V
 [Google Drive]: https://drive.google.com/drive/folders/1qq6w-eCvjxgfiQCCxPN9_0ah1DLTgl27?usp=sharing
