@@ -24,7 +24,7 @@
 
 * Step 1: Read the [Project One Sheet]; _In the process of being updated_
 
-* Step 2: Attend a volunteer onboarding session which is run very 2 weeks via Meetup.
+* Step 2: Attend a Hack for LA volunteer onboarding session which is run very 2 weeks via Meetup. This is the first step before finding a project.
 [Sign up here](https://www.hackforla.org/getting-started)
 
 * Step 3: Attend some of our meetings as an observer.  
