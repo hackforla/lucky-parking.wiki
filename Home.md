@@ -15,7 +15,7 @@
 
 # Objectives
 
-* Deliver value to Hack for LA stakeholders or end-users
+* Deliver value to Hack for LA stakeholders and end-users
 * Ensure the team is running efficiently and effectively
 * Create inclusive opportunities for professional development
 
