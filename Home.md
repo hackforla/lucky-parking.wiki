@@ -15,7 +15,6 @@
 
 # Objectives
 
-* Ensure volunteers are achieving their goals
 * Deliver value to Hack for LA stakeholders or end-users
 * Ensure the team is running efficiently and effectively
 * Create inclusive opportunities for professional development
@@ -23,7 +22,7 @@
 
 # Want to join us?
 
-* Step 1: Read the [Project One Sheet]; _This is old and will be replaced_
+* Step 1: Read the [Project One Sheet]; _In the process of being updated_
 
 * Step 2: Attend a volunteer onboarding session which is run very 2 weeks via Meetup.
 [Sign up here](https://www.hackforla.org/getting-started)
