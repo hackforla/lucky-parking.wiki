@@ -27,7 +27,7 @@
 * Step 2: Attend a Hack for LA volunteer onboarding session which is run very 2 weeks via Meetup. This is the first step before finding a project.
 [Sign up here](https://www.hackforla.org/getting-started)
 
-* Step 3: Attend some of our meetings as an observer.  
+* Step 3: Attend some of our meetings as an observer. We have general meeting every Monday at 6PM PST. Zoom info can be found in the LuckParking slack channel.
 
 * Step 4: If you want to join the team.  Let us know
 
