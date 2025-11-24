@@ -5,10 +5,8 @@
 [Google Drive]: https://drive.google.com/drive/folders/1qq6w-eCvjxgfiQCCxPN9_0ah1DLTgl27?usp=sharing
 [Team Roster]: https://docs.google.com/spreadsheets/d/1wsHeQrQNhOdjv5zl_xCcvbXo9OEFWddDPXCyxzs2EfQ/edit?usp=sharing
 [Hack for LA's 2FA Guide]: https://www.hackforla.org/guide-pages/2FA
-[Project Management Board]: https://github.com/hackforla/lucky-parking/projects/3
-[UI/UX Board]: https://github.com/hackforla/lucky-parking/projects/6
-[Development Project Board]: https://github.com/hackforla/lucky-parking/projects/7
 [Zoom]: https://codeforamerica.zoom.us/j/96776399388?pwd=M3pucHFTN1RJZjg2YlpHZHlYd1ZUQT09
+[Lucky Parking Issues]:
 
 
 # Welcome to the Lucky-Parking wiki!
@@ -31,7 +29,7 @@
 
 * Step 4: If you want to join the team.  Let us know
 
-* Step 5: Review our [Project Management Board], [UI/UX Board], and [Development Project Board] to get familiar with current initiatives.
+* Step 5: Review [Lucky Parking Issues] to get familiar with current initiatives.
 
 [Product Vision](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit)
 
