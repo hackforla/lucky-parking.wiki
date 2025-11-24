@@ -31,7 +31,7 @@
 
 * Step 5: Review the documentation below to get familiar with current initiatives.
 
-    <!-- This is a comment that will not be visible in the rendered output, but will be in the HTML source. -->
+<!-- This is a comment that will not be visible in the rendered output, but will be in the HTML source. -->
 
 [Product Vision](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit)
 
