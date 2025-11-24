@@ -29,7 +29,9 @@
 
 * Step 4: If you want to join the team.  Let us know
 
-* Step 5: Review [Lucky Parking Issues] to get familiar with current initiatives.
+* Step 5: Review the documentation below to get familiar with current initiatives.
+
+//test comment
 
 [Product Vision](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit)
 
