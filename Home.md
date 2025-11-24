@@ -31,13 +31,14 @@
 
 * Step 5: Review the documentation below to get familiar with current initiatives.
 
+[Product Vision](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit); _In the process of being updated_
+
 <!-- This is a comment that will not be visible in the rendered output, but will be in the HTML source. -->
 
-[Product Vision](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit)
-
+<!--
 [Video of our Product History and our MVP](https://drive.google.com/file/d/1pLOU52bGF-DTGxiPZUmlW3EG71Ky5Bo2/view?usp=sharing)
 
-[Product Roadmap](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit); _In the process of being updated_
+[Product Roadmap](https://docs.google.com/document/d/1wW6FMHgHPm4no3rHfXhO4akZ-s78khHEdI2CPe3sPNU/edit) -->
 
 [User Personas](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=1665%3A8972)
 
