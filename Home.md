@@ -6,7 +6,7 @@
 [Team Roster]: https://docs.google.com/spreadsheets/d/1wsHeQrQNhOdjv5zl_xCcvbXo9OEFWddDPXCyxzs2EfQ/edit?usp=sharing
 [Hack for LA's 2FA Guide]: https://www.hackforla.org/guide-pages/2FA
 [Zoom]: https://codeforamerica.zoom.us/j/96776399388?pwd=M3pucHFTN1RJZjg2YlpHZHlYd1ZUQT09
-[Lucky Parking Issues]:
+[Lucky Parking Issues]: https://github.com/hackforla/lucky-parking/issues
 
 
 # Welcome to the Lucky-Parking wiki!
