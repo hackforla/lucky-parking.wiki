@@ -36,6 +36,12 @@
 
 </details>
 
+<summary>Product Managers' Guides</summary>
+
+<br>
+
+
+
 
 <details>
 <summary>UX Researchers' Guides</summary>
@@ -81,11 +87,6 @@
 
 
 <details>
-<summary>Product Managers' Guides</summary>
-
-<br>
-
-
 
 </details>
 
