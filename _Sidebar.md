@@ -30,10 +30,11 @@
 </details>
 
 <details>
-<summary>Product Managers Guides</summary>
+<summary>Product Managers' Guides</summary>
 <br>
 
-+ **[Lucky Parking Product Journey](Lucky-Parking-Product-Journey)**
++ **[Hack for LA Product Management Community of Practice (CoP)](https://github.com/hackforla/product-management)**
++ **[Hack for LA Story Pointing ](https://github.com/hackforla/product-management/wiki/Size-Labels)**
 </details>
 
 <details>
