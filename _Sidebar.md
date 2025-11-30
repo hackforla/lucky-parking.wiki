@@ -54,6 +54,7 @@
 <details>
 <summary>Developers' Guides</summary>
 <br>
+
 + **[DEV Responsibilities](DEV-Responsibilities)** 
 + **[Contributing to the Lucky Parking Repository](Developer-Contributing-Guide)**
 + **[Pull Request Review Process](How-to-Review-Pull-Requests)**
