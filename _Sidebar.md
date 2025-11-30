@@ -30,7 +30,7 @@
 </details>
 
 </details>
-<summary>Product Managers' Guides</summary>
+<summary>Product Managers Guides</summary>
 <br>
 
 + **[Lucky Parking Product Journey](Lucky-Parking-Product-Journey)**
