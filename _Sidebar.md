@@ -44,6 +44,13 @@
 </details>
 
 <details>
+<summary>UX Researchers' Guides</summary>
+<br>
+
++ **[UX Responsibilities](UX-Responsibilities)**
+</details>
+
+<details>
 <summary>UI Designers' Guides</summary>
 <br>
 
