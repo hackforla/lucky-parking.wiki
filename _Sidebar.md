@@ -40,7 +40,7 @@
 
 <br>
 
-
+</details>
 
 
 <details>
@@ -84,12 +84,6 @@
 + **[Pull Request Review Process](How-to-Review-Pull-Requests)**
 
 </details>
-
-
-<details>
-
-</details>
-
 
 ## Offboarding
 <details>
