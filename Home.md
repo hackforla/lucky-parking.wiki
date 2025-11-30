@@ -64,12 +64,10 @@
 
 ## PM Guide
 * [Hack for LA Product Management Community of Practice (CoP)](https://github.com/hackforla/product-management)
-* [PM Responsibilities - old](PM-Responsibilities)
 * [Hack for LA Story Pointing ](https://github.com/hackforla/product-management/wiki/Size-Labels)
 
 ## Research Guide
 * [UX Responsibilities](UX-Responsibilities)
-* [Hack for LA Story Pointing ](https://github.com/hackforla/product-management/wiki/Size-Labels)
 
 ## UX/UI Guide
 * [UI Responsibilities](UI-Responsibilities)
