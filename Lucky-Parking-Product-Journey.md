@@ -69,8 +69,8 @@ For more information on Markdown, visit: https://www.markdownguide.org/basic-syn
 
 <a name="Top"/>
 
-Under Construction
-
+# Under Construction
+<!--
 | Table of Contents | 
 | ------------- |
 | [Research Questions](#ResearchQuestions) |
@@ -235,4 +235,4 @@ Current application:
 ## Next Steps
 Our next steps:
 
-[Return to top](#Top)
+[Return to top](#Top) -->
