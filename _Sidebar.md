@@ -55,7 +55,7 @@
 <br>
 
 + **[Data Team Responsibilities](Data-Team-Responsibilities)**
-+ **[Contributing to the Lucky Parking Repository](Data-Team-Contributing-Guide)*
++ **[Contributing to the Lucky Parking Repository](Data-Team-Contributing-Guide)**
 </details>
 
 <details>
