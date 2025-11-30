@@ -40,7 +40,7 @@
 <summary>Product Managers' Guides</summary>
 <br>
 
-+ **[UX Responsibilities](UX-Responsibilities)**
++ **[Lucky Parking Product Journey](Lucky-Parking-Product-Journey)**
 </details>
 
 <details>
