@@ -37,13 +37,6 @@
 </details>
 
 <details>
-<summary>Product Managers' Guides</summary>
-<br>
-
-+ **[Lucky Parking Product Journey](Lucky-Parking-Product-Journey)**
-</details>
-
-<details>
 <summary>UX Researchers' Guides</summary>
 <br>
 
