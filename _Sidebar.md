@@ -63,5 +63,7 @@
 <details>
 <summary>Handing over responsibilities</summary>
 <br>
+
 + **[Offboarding Checklist](Offboarding-Checklist)**
+
 </details>
