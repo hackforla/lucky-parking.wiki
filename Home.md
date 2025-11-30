@@ -46,7 +46,7 @@
 
 [User Empathy Maps](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=731%3A220)
 
-[Low Fidelity Prototype](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=731%3A219)
+[Prototype - LoFI](https://www.figma.com/file/R3N7mvDtlFbFgQm4OXcMih/Lucky-Parking?node-id=731%3A219)
 
 # Team meetings
 
