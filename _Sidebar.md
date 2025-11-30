@@ -37,7 +37,7 @@
 </details>
 
 <details>
-<summary>UX Researchers' Guides</summary>
+<summary>Product Managers' Guides</summary>
 <br>
 
 + **[UX Responsibilities](UX-Responsibilities)**
