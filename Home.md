@@ -7,6 +7,7 @@
 [Hack for LA's 2FA Guide]: https://www.hackforla.org/guide-pages/2FA
 [Zoom]: https://codeforamerica.zoom.us/j/96776399388?pwd=M3pucHFTN1RJZjg2YlpHZHlYd1ZUQT09
 [Lucky Parking Issues]: https://github.com/hackforla/lucky-parking/issues
+[Lucky Parking Competitive Analysis]: https://drive.google.com/drive/folders/1QXIgDXvV2_wlLjcyai4F1LidqfDOlf2l?ths=true
 
 
 # Welcome to the Lucky-Parking wiki!
@@ -65,6 +66,7 @@
 ## PM Guide
 * [Hack for LA Product Management Community of Practice (CoP)](https://github.com/hackforla/product-management)
 * [Hack for LA Story Pointing ](https://github.com/hackforla/product-management/wiki/Size-Labels)
+* [Lucky Parking Competitive Analysis]
 
 ## Research Guide
 * [UX Responsibilities](UX-Responsibilities)
